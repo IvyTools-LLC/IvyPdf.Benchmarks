@@ -1,0 +1,120 @@
+{
+  "name": "restored-edgar-dev-and-heldout",
+  "documents": [
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/AAPL_10Q_2026-05-01/doc.pdf",
+      "id": "AAPL_10Q_2026-05-01"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/CAT_10Q_2026-05-06/doc.pdf",
+      "id": "CAT_10Q_2026-05-06"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/GS_10Q_2026-05-01/doc.pdf",
+      "id": "GS_10Q_2026-05-01"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/JPM_10Q_2026-05-01/doc.pdf",
+      "id": "JPM_10Q_2026-05-01"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/KO_10Q_2026-07-29/doc.pdf",
+      "id": "KO_10Q_2026-07-29"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/MSFT_10Q_2026-04-29/doc.pdf",
+      "id": "MSFT_10Q_2026-04-29"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/PFE_10Q_2026-05-05/doc.pdf",
+      "id": "PFE_10Q_2026-05-05"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/UNH_10Q_2026-05-05/doc.pdf",
+      "id": "UNH_10Q_2026-05-05"
+    },
+    {
+      "split": "dev",
+      "pdf": "../../bench/edgar-tables/filings/WFC_10Q_2026-07-28/doc.pdf",
+      "id": "WFC_10Q_2026-07-28"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/AIG_10Q_2026-08-07/doc.pdf",
+      "id": "AIG_10Q_2026-08-07"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/AMZN_10Q_2026-07-31/doc.pdf",
+      "id": "AMZN_10Q_2026-07-31"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/BAC_10Q_2026-07-31/doc.pdf",
+      "id": "BAC_10Q_2026-07-31"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/C_10Q_2026-05-07/doc.pdf",
+      "id": "C_10Q_2026-05-07"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/DUK_10Q_2026-08-04/doc.pdf",
+      "id": "DUK_10Q_2026-08-04"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/GE_10Q_2026-07-16/doc.pdf",
+      "id": "GE_10Q_2026-07-16"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/GOOGL_10Q_2026-07-23/doc.pdf",
+      "id": "GOOGL_10Q_2026-07-23"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/HON_10Q_2026-07-23/doc.pdf",
+      "id": "HON_10Q_2026-07-23"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/MET_10Q_2026-08-06/doc.pdf",
+      "id": "MET_10Q_2026-08-06"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/MS_10Q_2026-08-04/doc.pdf",
+      "id": "MS_10Q_2026-08-04"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/NVDA_10K_2026-02-25/doc.pdf",
+      "id": "NVDA_10K_2026-02-25"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/NVDA_10Q_2026-08-26/doc.pdf",
+      "id": "NVDA_10Q_2026-08-26"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/WMT_10K_2026-03-13/doc.pdf",
+      "id": "WMT_10K_2026-03-13"
+    },
+    {
+      "split": "holdout",
+      "pdf": "../../bench/edgar-tables/filings_holdout/WMT_10Q_2026-08-28/doc.pdf",
+      "id": "WMT_10Q_2026-08-28"
+    }
+  ]
+}
